@@ -9,7 +9,11 @@ project(${PROJECT_NAME} VERSION ${PROJECT_VERSION} LANGUAGES CXX)
 include(FetchContent)
 
 # add_compile_options(-c -Wall -Wextra -O3 -std=c++26)
-add_compile_options(-c -Wall -O3 -std=c++26)
+add_compile_options(-c -O3 -std=c++26
+        -Wall
+        -Wextra
+        -Wnrvo  #  warns you if NRVO is possible but the compiler didn’t perform it.
+)
 
 message(STATUS "MySQL ---> ${THIRD_PARTY_DIR}/mysql-connector-cpp")
 include_directories(${THIRD_PARTY_DIR}/mysql-connector-cpp/include)

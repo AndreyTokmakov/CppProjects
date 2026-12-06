@@ -22,7 +22,11 @@ message (STATUS "   OPENSSL_VERSION: ${OPENSSL_VERSION}")
 message (STATUS "   OPENSSL_APPLINK_SOURCE: ${OPENSSL_APPLINK_SOURCE}")
 # ]===]
 
-add_compile_options(-c -Wall -Wextra -O3 -std=c++2a)
+add_compile_options(-c -O3 -std=c++26
+        -Wall
+        -Wextra
+        -Wnrvo  #  warns you if NRVO is possible but the compiler didn’t perform it.
+)
 
 # include all components
 add_executable(${PROJECT_NAME}

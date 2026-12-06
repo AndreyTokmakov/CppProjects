@@ -2,8 +2,14 @@ cmake_minimum_required(VERSION 3.16)
 project(CppSTDLibrary)
 
 set(CMAKE_CXX_STANDARD 26)
+
 # add_compile_options(-c -Wall -Wextra -O3 -std=c++26)
-add_compile_options(-c -std=c++26 -Wall -O3 -fcontracts)
+# add_compile_options(-c -std=c++26 -Wall -O3 -fcontracts)
+add_compile_options(-c -O3 -fcontracts -std=c++26
+		-Wall
+		-Wextra
+		-Wnrvo  #  warns you if NRVO is possible but the compiler didn’t perform it.
+)
 
 add_executable(${PROJECT_NAME}
         main.cpp

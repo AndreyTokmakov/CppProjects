@@ -8,7 +8,11 @@ set(PROJECT_VERSION 1.0.0.0)
 project(${PROJECT_NAME} VERSION ${PROJECT_VERSION} LANGUAGES CXX)
 
 find_package(OpenSSL REQUIRED)
-add_compile_options(-c -Wall -Wextra -O3 -std=c++26)
+add_compile_options(-c -O3 -std=c++26
+        -Wall
+        -Wextra
+        -Wnrvo  #  warns you if NRVO is possible but the compiler didn’t perform it.
+)
 
 include_directories(${THIRD_PARTY_DIR}/liburing/install_dir/include)
 link_directories(${THIRD_PARTY_DIR}/liburing/install_dir/lib)
