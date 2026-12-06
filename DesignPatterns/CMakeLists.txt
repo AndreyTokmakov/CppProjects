@@ -157,6 +157,8 @@ add_executable(${PROJECT_NAME}
 		Passkey_Idiom/PasskeyIdiom.cpp
 		Passkey_Idiom/PasskeyTemplate.cpp
 		FactoryClasses/FactoryClasses.cpp
+
+		ClassVariantStateMachine/ClassVariantStateMachine.cpp
 )
 
 # Link libraries to the project/executable

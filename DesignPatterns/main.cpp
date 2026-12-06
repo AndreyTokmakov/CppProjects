@@ -28,6 +28,7 @@ Description : Software design patterns C++ test project
 #include "PImpl/PImpl.hpp"
 #include "Command/Command.hpp"
 #include "ChainOfResponsibility/ChainOfResponsibility.hpp"
+#include "ClassVariantStateMachine/ClassVariantStateMachine.hpp"
 #include "Decorator/Decorator.h"
 #include "Observer/Observer.h"
 #include "FabricMethod/FabricMethod.h"
@@ -60,6 +61,7 @@ Description : Software design patterns C++ test project
 #include "FactoryMethod_TypeSequence/FactoryMethod_TypeSequence.hpp"
 #include "ImmutableObjects/ImmutableObjects.hpp"
 #include "SignalSlot/SignalSlot.hpp"
+#include "ClassVariantStateMachine/ClassVariantStateMachine.hpp"
 
 
 int main([[maybe_unused]]  int argc,
@@ -127,6 +129,8 @@ int main([[maybe_unused]]  int argc,
     // Filter::TestAll();
 
     // immutable_objects::TestAll();
+
+    class_variant_state_machine::TestAll();
 
     SignalSlot::TestAll();
 }
