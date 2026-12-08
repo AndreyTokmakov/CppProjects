@@ -159,9 +159,13 @@ add_executable(${PROJECT_NAME}
 		FactoryClasses/FactoryClasses.cpp
 
 		ClassVariantStateMachine/ClassVariantStateMachine.cpp
+		DoubleBuffering/DoubleBuffering.cpp
 )
 
-# Link libraries to the project/executable
-target_link_libraries(${PROJECT_NAME} PUBLIC
+target_include_directories(${PROJECT_NAME} PUBLIC "${CMAKE_SOURCE_DIR}/Utilities")
+target_link_directories(${PROJECT_NAME} PUBLIC "${CMAKE_BINARY_DIR}/Utilities")
+
+TARGET_LINK_LIBRARIES(${PROJECT_NAME}
+		utils
 		pthread
 )

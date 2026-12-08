@@ -62,6 +62,7 @@ Description : Software design patterns C++ test project
 #include "ImmutableObjects/ImmutableObjects.hpp"
 #include "SignalSlot/SignalSlot.hpp"
 #include "ClassVariantStateMachine/ClassVariantStateMachine.hpp"
+#include "DoubleBuffering/DoubleBuffering.hpp"
 
 
 int main([[maybe_unused]]  int argc,
@@ -129,9 +130,9 @@ int main([[maybe_unused]]  int argc,
     // Filter::TestAll();
 
     // immutable_objects::TestAll();
+    // class_variant_state_machine::TestAll();
+    double_buffering::TestAll();
 
-    class_variant_state_machine::TestAll();
-
-    SignalSlot::TestAll();
+    // SignalSlot::TestAll();
 }
 
