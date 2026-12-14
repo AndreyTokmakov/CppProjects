@@ -89,8 +89,11 @@ add_executable(${PROJECT_NAME}
 		ObjectOrientedProgramming/Operators.cpp
 		ObjectOrientedProgramming/RefQualifierMemberFunctions.cpp
 		ObjectOrientedProgramming/ConstexprVirtualFunctions.cpp
+
         Optional/Optional.cpp
         Optional/Custom_Optional.cpp
+        Optional/Monadic_Operations.cpp
+
 		PolymorphicMemoryResources/PolymorphicMemoryResources.cpp
 		Polymorphic/Polymorphic.cpp
 
